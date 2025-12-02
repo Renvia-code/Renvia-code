@@ -49,9 +49,7 @@ Not chatbots. Not demos. Production systems that run 24/7.
 
 ## Open Source
 
-<a href="https://github.com/Renvia-code/best-cursor-rules">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Renvia-code&repo=best-cursor-rules&theme=transparent&hide_border=true" />
-</a>
+[![best-cursor-rules](https://img.shields.io/badge/best--cursor--rules-Battle--tested%20Cursor%20AI%20rules-blue?style=for-the-badge&logo=github)](https://github.com/Renvia-code/best-cursor-rules)
 
 <br>
 
