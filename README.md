@@ -58,7 +58,7 @@ Not chatbots. Not demos. Production systems that run 24/7.
 We work with businesses that have real problems to solve. If that's you:
 
 **→** [renvia.in](https://www.renvia.in)  
-**→** [support@renvia.tech](mailto:support@renvia.tech)
+**→** [code@renvia.in](mailto:support@renvia.tech)
 
 <br>
 
